@@ -1,0 +1,50 @@
+{
+    "author": "Steven Olmsted <steven.olmsted@ibigroup.com>",
+    "bugs": "https://github.com/ibi-group/isotropic-persist-state/issues",
+    "dependencies": {
+        "isotropic-error": "~0.14.1",
+        "isotropic-initializable": "~0.14.0",
+        "isotropic-later": "~0.15.1",
+        "isotropic-make": "~0.14.1"
+    },
+    "description": "Base class for saving isotropic-state properties in a synchronous or asynchronous store",
+    "devDependencies": {
+        "isotropic-dev-dependencies": "~0.5.0",
+        "isotropic-state": "~0.3.0"
+    },
+    "engines": {
+        "node": "^26.15.1",
+        "npm": "^11.21.3"
+    },
+    "files": [
+        "lib"
+    ],
+    "homepage": "https://github.com/ibi-group/isotropic-persist-state",
+    "keywords": [
+        "database",
+        "isotropic",
+        "load",
+        "observable",
+        "persist",
+        "save",
+        "state",
+        "storage"
+    ],
+    "license": "BSD-3-Clause",
+    "main": "lib/persist-state.js",
+    "name": "isotropic-persist-state",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ibi-group/isotropic-persist-state.git"
+    },
+    "scripts": {
+        "lint": "eslint eslint.config.js lib package.json test",
+        "posttest": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json check-coverage",
+        "prepare": "node ./node_modules/isotropic-dev-dependencies/lib/install-git-hooks.js",
+        "prepublishOnly": "npm test",
+        "pretest": "npm run lint",
+        "test": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json node --test"
+    },
+    "type": "module",
+    "version": "0.0.0"
+}
